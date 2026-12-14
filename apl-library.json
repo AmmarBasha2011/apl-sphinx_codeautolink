@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_codeautolink",
+  "package": "sphinx-codeautolink",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_codeautolink للغة APL",
+  "description": "مكتبة sphinx_codeautolink للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_codeautolink.",
+  "entry": "sphinx_codeautolink_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-codeautolink"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_codeautolink"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_codeautolink"
+}
